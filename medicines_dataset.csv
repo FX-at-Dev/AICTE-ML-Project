@@ -1,0 +1,1002 @@
+BrandName,GenericName,Uses
+Crocin,Paracetamol,"Fever, Pain Relief"
+Dolo 650,Paracetamol,"Fever, Pain Relief"
+Augmentin,Amoxicillin + Clavulanate,Bacterial Infections
+Allegra,Fexofenadine,Allergies
+Lipitor,Atorvastatin,High Cholesterol
+Glucophage,Metformin,Type 2 Diabetes
+Aspirin,Acetylsalicylic Acid,"Pain, Heart Attack Prevention"
+Benadryl,Diphenhydramine,"Allergies, Cough"
+Calpol,Paracetamol,"Fever, Pain Relief"
+Zyrtec,Cetirizine,Allergies
+Amoxil,Amoxicillin,Bacterial Infections
+Synthroid,Levothyroxine,Hypothyroidism
+Nexium,Esomeprazole,"Acid Reflux, GERD"
+Plavix,Clopidogrel,Blood Thinner
+Crestor,Rosuvastatin,High Cholesterol
+Advil,Ibuprofen,"Pain, Inflammation"
+Tylenol,Paracetamol,"Pain, Fever"
+Motrin,Ibuprofen,"Pain, Inflammation"
+Zoloft,Sertraline,"Depression, Anxiety"
+Prozac,Fluoxetine,"Depression, OCD"
+Combiflam,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Vicks Action 500,Paracetamol + Diphenhydramine + Caffeine,"Cold, Headache"
+Corex,Chlorpheniramine + Codeine,Dry Cough
+Gelusil,Aluminium Hydroxide + Magnesium Hydroxide,"Acidity, Heartburn"
+Digene,Aluminium Hydroxide + Magnesium Hydroxide,"Acidity, Heartburn"
+Saridon,Paracetamol + Propyphenazone + Caffeine,"Headache, Pain Relief"
+Disprin,Acetylsalicylic Acid,"Headache, Pain Relief"
+Eno,Sodium Bicarbonate + Citric Acid + Sodium Carbonate,"Acidity, Indigestion"
+Volini,Diclofenac,"Muscle Pain, Joint Pain"
+Moov,Diclofenac,"Muscle Pain, Joint Pain"
+Avil,Pheniramine,Allergies
+Cetaphil,Cetyl Alcohol + Stearyl Alcohol,Skin Cleanser
+Betadine,Povidone-Iodine,"Antiseptic, Wound Care"
+Soframycin,Framycetin,Bacterial Skin Infections
+Dettol,Chloroxylenol,"Antiseptic, Disinfectant"
+Voveran,Diclofenac,"Pain, Inflammation"
+Zinetac,Ranitidine,"Acidity, Stomach Ulcers"
+Pantocid,Pantoprazole,"Acidity, GERD"
+Omez,Omeprazole,"Acidity, Stomach Ulcers"
+Rantac,Ranitidine,"Acidity, Stomach Ulcers"
+Azee,Azithromycin,Bacterial Infections
+Taxim,Cefotaxime,Bacterial Infections
+Monocef,Ceftriaxone,Bacterial Infections
+Cifran,Ciprofloxacin,Bacterial Infections
+Norflox,Norfloxacin,Bacterial Infections
+Deriphyllin,Etofylline + Theophylline,"Asthma, COPD"
+Asthalin,Salbutamol,"Asthma, COPD"
+Levolin,Levosalbutamol,"Asthma, COPD"
+Seroflo,Salmeterol + Fluticasone,"Asthma, COPD"
+Foracort,Formoterol + Budesonide,"Asthma, COPD"
+Thyronorm,Levothyroxine,Hypothyroidism
+Eltroxin,Levothyroxine,Hypothyroidism
+Glycomet,Metformin,Type 2 Diabetes
+Amaryl,Glimepiride,Type 2 Diabetes
+Janumet,Sitagliptin + Metformin,Type 2 Diabetes
+Telma,Telmisartan,High Blood Pressure
+Amlokind,Amlodipine,High Blood Pressure
+Concor,Bisoprolol,High Blood Pressure
+Losar,Losartan,High Blood Pressure
+Tritace,Ramipril,High Blood Pressure
+Momepium,Amrinone,"Asthma, COPD"
+Losaxacin 200,Umeclidinium,"Asthma, COPD"
+Ciprovir,Povidone-Iodine,"Antiseptic, Wound Care"
+Cetavir,Bevantolol,"Asthma, COPD"
+Bitolvir,Celiprolol,"Asthma, COPD"
+Levomine 200,Salmeterol + Fluticasone,"Asthma, COPD"
+Chlorrin,Metoprolol,"Asthma, COPD"
+Esomin,Penbutolol,"Asthma, COPD"
+Bopincort,Arformoterol,"Asthma, COPD"
+Cefmycin,Cloranolol,"Asthma, COPD"
+Tionac 650,Ethylnorepinephrine,"Asthma, COPD"
+Ivernate 800,Ramipril,High Blood Pressure
+Xibezine,Atorvastatin,High Cholesterol
+Ibuxime,Tazolol,"Asthma, COPD"
+Spiromol 650,Itraconazole,Fungal Infections
+Picucort 250,Cetirizine,Allergies
+Ciprodine,Celiprolol,"Asthma, COPD"
+Noredol 650,Protokylol,"Asthma, COPD"
+Beclopine,Albendazole,Parasitic Worm Infections
+Dobugrel 650,Metaproterenol,"Asthma, COPD"
+Metaprozole,Diphenhydramine,"Allergies, Cough"
+Ibumine,Formoterol + Budesonide,"Asthma, COPD"
+Vilancin,Oxprenolol,"Asthma, COPD"
+Ibunide 500,Cimaterol,"Asthma, COPD"
+Domsone,Losartan,High Blood Pressure
+Azixine,Timolol,"Asthma, COPD"
+Tulodol,Penbutolol,"Asthma, COPD"
+Povisone 400,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Povinol,Formoterol + Budesonide,"Asthma, COPD"
+Glimrin 650,Metoprolol,"Asthma, COPD"
+Dilemin 800,Levothyroxine,Hypothyroidism
+Levalmin,Chloroxylenol,"Antiseptic, Disinfectant"
+Levalmine,Methylprednisolone,"Inflammation, Autoimmune Conditions"
+Coltexine,Bevantolol,"Asthma, COPD"
+Sulfonnol,Isoxsuprine,"Asthma, COPD"
+Prenalrol,Losartan,High Blood Pressure
+Umezole 400,Isoetharine,"Asthma, COPD"
+Vilanline,Bupranolol,"Asthma, COPD"
+Oxyfedine,Levothyroxine,Hypothyroidism
+Methylnol,Dexpropranolol,"Asthma, COPD"
+Orcicin,Propranolol,"Asthma, COPD"
+Carazine,Terbutaline,"Asthma, COPD"
+Arforrin,Nardeterol,"Asthma, COPD"
+Ciproxacin 100,Betamethasone,"Inflammation, Autoimmune Conditions"
+Loraxacin,Levosalbutamol,"Asthma, COPD"
+Ciclefen,Atorvastatin,High Cholesterol
+Esonol,Procaterol,"Asthma, COPD"
+Omecort,Nardeterol,"Asthma, COPD"
+Levobugrel,Vilanterol,"Asthma, COPD"
+Predpine,Norepinephrine,"Asthma, COPD"
+Beclovir,Alprenolol,"Asthma, COPD"
+Oselline 250,Amlodipine,High Blood Pressure
+Cartezine 100,Diphenhydramine,"Allergies, Cough"
+Xibepium,Carbuterol,"Asthma, COPD"
+Diphenzole,Paracetamol,"Fever, Pain Relief"
+Diclorol 650,Carteolol,"Asthma, COPD"
+Procacin,Alprenolol,"Asthma, COPD"
+Bufuzole 650,Carbuterol,"Asthma, COPD"
+Flutipium 250,Ephedrine,"Asthma, COPD"
+Dioxepine 800,Penbutolol,"Asthma, COPD"
+Predzine 200,Tilisolol,"Asthma, COPD"
+Esoxacin,Atorvastatin,High Cholesterol
+Ritorin 650,Bambuterol,"Asthma, COPD"
+Arotirin,Methoxyphenamine,"Asthma, COPD"
+Clorsone,Sibenadet,"Asthma, COPD"
+Terbuzole,Moprolol,"Asthma, COPD"
+Tretomine,Tilisolol,"Asthma, COPD"
+Terbipine,Pantoprazole,"Acidity, GERD"
+Ranigrel 400,Sibenadet,"Asthma, COPD"
+Paramol,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Esmofen,Ciprofloxacin,Bacterial Infections
+Cipronate 400,Tretoquinol,"Asthma, COPD"
+Cetatan,Brovallol,"Asthma, COPD"
+Xamodine,Metformin,Type 2 Diabetes
+Methylxime 1000,Xamoterol,"Asthma, COPD"
+Cetiquine,Sitagliptin + Metformin,Type 2 Diabetes
+Bevanxine,Glycopyrrolate,"Asthma, COPD"
+Methoxynol,Etafedrine,"Asthma, COPD"
+Timopium,Fluoxetine,"Depression, OCD"
+Bupraxine,Cetirizine,Allergies
+Prenalquine,Levocetirizine,Allergies
+Betadine 200,Toliprolol,"Asthma, COPD"
+Fenocin,Pantoprazole,"Acidity, GERD"
+Metipranac 400,Tiotropium,"Asthma, COPD"
+Hydrodine,Diclofenac,"Muscle Pain, Joint Pain"
+Mebenzole 650,Dopamine,"Asthma, COPD"
+Metnol,Fenoterol,"Asthma, COPD"
+Domquine,Mabuterol,"Asthma, COPD"
+Olodavir,Ritodrine,"Asthma, COPD"
+Phenmine,Pronethalol,"Asthma, COPD"
+Quinpine 800,Bucumolol,"Asthma, COPD"
+Etafecort,Acebutolol,"Asthma, COPD"
+Olodazine 1000,Mepindolol,"Asthma, COPD"
+Rimiride 200,Hexoprenaline,"Asthma, COPD"
+Dexprotin,Itraconazole,Fungal Infections
+Amonac 650,Ibuprofen,"Pain, Inflammation"
+Nadodol 500,Isoetharine,"Asthma, COPD"
+Dopatan,Butofilolol,"Asthma, COPD"
+Carbucin,Reproterol,"Asthma, COPD"
+Coltezole 100,Celiprolol,"Asthma, COPD"
+Bufepine 250,Sulfonterol,"Asthma, COPD"
+Norecort,Acebutolol,"Asthma, COPD"
+Timopium 500,Beclomethasone,"Asthma, COPD"
+Pindorol,Epinephrine,"Asthma, COPD"
+Tolixime,Dobutamine,"Asthma, COPD"
+Fexoline 500,Penbutolol,"Asthma, COPD"
+Sotelol,Dilevalol,"Asthma, COPD"
+Procazine,Sotalol,"Asthma, COPD"
+Buprapine,Epanolol,"Asthma, COPD"
+Epatan,Pirbuterol,"Asthma, COPD"
+Labenide,Ibopamine,"Asthma, COPD"
+Oseldine,Isoxsuprine,"Asthma, COPD"
+Sertdol,Albuterol,"Asthma, COPD"
+Metoproride,Isoxsuprine,"Asthma, COPD"
+Tretopine,Dopamine,"Asthma, COPD"
+Metrin 800,Dexpropranolol,"Asthma, COPD"
+Tazopium 650,Xamoterol,"Asthma, COPD"
+Butotan,Salmefamol,"Asthma, COPD"
+Labenate 1000,Montelukast,"Asthma, Allergies"
+Indapium,Glycopyrrolate,"Asthma, COPD"
+Iboparol 1000,Salmefamol,"Asthma, COPD"
+Oflonide,Xibenolol,"Asthma, COPD"
+Sibencort,Cetamolol,"Asthma, COPD"
+Epacort,Bucindolol,"Asthma, COPD"
+Celinide 800,Omeprazole,"Acidity, Stomach Ulcers"
+Framxacin,Fexofenadine,Allergies
+Carbumine,Dexamethasone,"Inflammation, Autoimmune Conditions"
+Procanate 500,Oxprenolol,"Asthma, COPD"
+Clotrivir,Clorprenaline,"Asthma, COPD"
+Fluzole,Reproterol,"Asthma, COPD"
+Domvir,Telmisartan,High Blood Pressure
+Pararide,Picumeterol,"Asthma, COPD"
+Povimin 650,Tretoquinol,"Asthma, COPD"
+Umezine,Ketoconazole,Fungal Infections
+Omepine,Acebutolol,"Asthma, COPD"
+Protonac,Metoprolol,"Asthma, COPD"
+Xamoxine,Acyclovir,Viral Infections
+Orciride,Bopindolol,"Asthma, COPD"
+Mebenmycin,Bopindolol,"Asthma, COPD"
+Diclorin,Practolol,"Asthma, COPD"
+Budedol 400,Fenoterol,"Asthma, COPD"
+Predpium,Celiprolol,"Asthma, COPD"
+Etafeline,Pindolol,"Asthma, COPD"
+Pantocin,Levalbuterol,"Asthma, COPD"
+Tioxine,Amlodipine,High Blood Pressure
+Bunimin,Protokylol,"Asthma, COPD"
+Rosudol 100,Terbinafine,Fungal Infections
+Dobudol,Pheniramine,Allergies
+Alumxine 100,Moprolol,"Asthma, COPD"
+Levoride 400,Terbutaline,"Asthma, COPD"
+Olodarol 200,Diphenhydramine,"Allergies, Cough"
+Xibedine,Ethylnorepinephrine,"Asthma, COPD"
+Dexprotan,Vilanterol,"Asthma, COPD"
+Cimasone,Fluconazole,Fungal Infections
+Isoprogrel 1000,Doxycycline,Bacterial Infections
+Ciclecort 800,Zinterol,"Asthma, COPD"
+Momerol 650,Hydroxychloroquine,Viral Infections
+Butoxine 800,Aclidinium,"Asthma, COPD"
+Oxyfenate 400,Prednisolone,"Inflammation, Autoimmune Conditions"
+Epagrel 100,Levalbuterol,"Asthma, COPD"
+Sulfonpium 250,Mometasone,"Asthma, Allergies"
+Atenocort,Metoprolol,"Asthma, COPD"
+Diphenrol 800,Tilisolol,"Asthma, COPD"
+Cimaline,Ranitidine,"Acidity, Stomach Ulcers"
+Ibopanide 400,Labetalol,"Asthma, COPD"
+Penbutan 650,Bopindolol,"Asthma, COPD"
+Tretonol 650,Albendazole,Parasitic Worm Infections
+Levolol,Bopindolol,"Asthma, COPD"
+Ethyldol,Ciclesonide,"Asthma, Allergies"
+Bucucin,Timolol,"Asthma, COPD"
+Methyldine 1000,Sulfonterol,"Asthma, COPD"
+Doxymycin,Etofylline + Theophylline,"Asthma, COPD"
+Tertamol,Glimepiride,Type 2 Diabetes
+Clotriline,Propranolol,"Asthma, COPD"
+Isoprotin,Deflazacort,"Inflammation, Autoimmune Conditions"
+Oflodine 100,Diclofenac,"Muscle Pain, Joint Pain"
+Etoquine,Bitolterol,"Asthma, COPD"
+Bufelol,Omeprazole,"Acidity, Stomach Ulcers"
+Oxpregrel,Acebutolol,"Asthma, COPD"
+Methylcin,Amlodipine,High Blood Pressure
+Vilannac 400,Isoproterenol,"Asthma, COPD"
+Tilizole 650,Beclomethasone,"Asthma, COPD"
+Ciprozole,Losartan,High Blood Pressure
+Nipraquine,Nadolol,"Asthma, COPD"
+Dobutamol,Oxyfedrine,"Asthma, COPD"
+Paraxacin,Penbutolol,"Asthma, COPD"
+Bitolnol,Methylprednisolone,"Inflammation, Autoimmune Conditions"
+Diphenmine,Ipratropium,"Asthma, COPD"
+Rimizine,Ciprofloxacin,Bacterial Infections
+Pindonac 250,Xibenolol,"Asthma, COPD"
+Deflaxacin,Arotinolol,"Asthma, COPD"
+Metrorin,Montelukast,"Asthma, Allergies"
+Metoprozine,Albendazole,Parasitic Worm Infections
+Itravir,Cefotaxime,Bacterial Infections
+Ritorol,Sotalol,"Asthma, COPD"
+Alumpium,Ciclesonide,"Asthma, Allergies"
+Albenvir 100,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Sulfondine,Isoxsuprine,"Asthma, COPD"
+Befumycin,Timolol,"Asthma, COPD"
+Oflotamol 500,Atorvastatin,High Cholesterol
+Bopinmine 500,Bucindolol,"Asthma, COPD"
+Nipranate 1000,Isoetharine,"Asthma, COPD"
+Dioxegrel,Tulobuterol,"Asthma, COPD"
+Etaferin,Esomeprazole,"Acid Reflux, GERD"
+Levaldine,Bufetolol,"Asthma, COPD"
+Carverin,Pheniramine,Allergies
+Metoprovir 500,Dexamethasone,"Inflammation, Autoimmune Conditions"
+Prenaldol,Levothyroxine,Hypothyroidism
+Isoxxine,Norepinephrine,"Asthma, COPD"
+Brovamol 200,Nipradilol,"Asthma, COPD"
+Ephefen,Bufetolol,"Asthma, COPD"
+Tilimycin,Paracetamol,"Fever, Pain Relief"
+Colterin,Betamethasone,"Inflammation, Autoimmune Conditions"
+Esmotin,Cetirizine,Allergies
+Coltequine,Hexoprenaline,"Asthma, COPD"
+Salmenac,Ondansetron,"Acidity, GERD"
+Flucomin 500,Zinterol,"Asthma, COPD"
+Oseltin,Ranitidine,"Acidity, Stomach Ulcers"
+Dolotamol,Prednisolone,"Inflammation, Autoimmune Conditions"
+Isoesone,Tretoquinol,"Asthma, COPD"
+Moprodol 800,Tertatolol,"Asthma, COPD"
+Zilpamin,Oxyfedrine,"Asthma, COPD"
+Montemycin,Metformin,Type 2 Diabetes
+Diclofen 1000,Povidone-Iodine,"Antiseptic, Wound Care"
+Isoenate,Levocetirizine,Allergies
+Sertcort,Ciclesonide,"Asthma, Allergies"
+Montepine,Timolol,"Asthma, COPD"
+Fenorol,Colterol,"Asthma, COPD"
+Acligrel 200,Tretoquinol,"Asthma, COPD"
+Tulopine 400,Hydroxychloroquine,Viral Infections
+Oflozole,Levosalbutamol,"Asthma, COPD"
+Sotegrel,Amoxicillin,Bacterial Infections
+Acydine 100,Pindolol,"Asthma, COPD"
+Cefnate,Sulfinalol,"Asthma, COPD"
+Doxyrol,Butofilolol,"Asthma, COPD"
+Ethylmol,Cefotaxime,Bacterial Infections
+Prenalride,Rosuvastatin,High Cholesterol
+Arfornac,Befunolol,"Asthma, COPD"
+Orcimine,Ciprofloxacin,Bacterial Infections
+Salmevir,Tertatolol,"Asthma, COPD"
+Atorlol,Penbutolol,"Asthma, COPD"
+Glycodine,Aclidinium,"Asthma, COPD"
+Terbuxime,Paracetamol,"Fever, Pain Relief"
+Telmicort,Vilanterol,"Asthma, COPD"
+Zilpazine,Tretoquinol,"Asthma, COPD"
+Tolisone,Cefotaxime,Bacterial Infections
+Isoproquine,Tertatolol,"Asthma, COPD"
+Bisotin,Zinterol,"Asthma, COPD"
+Zilpaline,Chloroxylenol,"Antiseptic, Disinfectant"
+Losaxine,Beclomethasone,"Asthma, COPD"
+Befuxime,Sertraline,"Depression, Anxiety"
+Amrimin 400,Omeprazole,"Acidity, Stomach Ulcers"
+Doxycin,Protokylol,"Asthma, COPD"
+Olodaline,Xibenolol,"Asthma, COPD"
+Esmomin,Chlorpheniramine + Codeine,Dry Cough
+Betaxorin,Nifenalol,"Asthma, COPD"
+Ibuzole,Pheniramine,Allergies
+Salmedine,Levosalbutamol,"Asthma, COPD"
+Cimapium,Bisoprolol,"Asthma, COPD"
+Sibennate 650,Fenoterol,"Asthma, COPD"
+Oxprerin,Beclomethasone,"Asthma, COPD"
+Dioxegrel 400,Propranolol,"Asthma, COPD"
+Itraquine,Isoetharine,"Asthma, COPD"
+Tolilol,Ethylnorepinephrine,"Asthma, COPD"
+Clotrizole,Bucindolol,"Asthma, COPD"
+Toliride 1000,Methoxyphenamine,"Asthma, COPD"
+Acligrel 250,Nadolol,"Asthma, COPD"
+Pirbunate,Pindolol,"Asthma, COPD"
+Ethylzole 650,Hexoprenaline,"Asthma, COPD"
+Metpine,Chlorpheniramine + Codeine,Dry Cough
+Salquine 100,Formoterol + Budesonide,"Asthma, COPD"
+Atenorol,Salmefamol,"Asthma, COPD"
+Dilelol,Hydroxychloroquine,Viral Infections
+Sulfonzole,Norfloxacin,Bacterial Infections
+Bucucin 100,Talinolol,"Asthma, COPD"
+Dolomol 250,Propranolol,"Asthma, COPD"
+Povimol,Procaterol,"Asthma, COPD"
+Oselzine,Butidrine,"Asthma, COPD"
+Nifemycin,Isoxsuprine,"Asthma, COPD"
+Lorarol 500,Clorprenaline,"Asthma, COPD"
+Oseltamol,Practolol,"Asthma, COPD"
+Sulfontamol,Acyclovir,Viral Infections
+Dexprorol,Terbinafine,Fungal Infections
+Oxprenac,Mabuterol,"Asthma, COPD"
+Sulfonnac,Nadolol,"Asthma, COPD"
+Losalol 400,Budesonide,"Asthma, COPD"
+Hexorol,Metaproterenol,"Asthma, COPD"
+Prenaltin,Losartan,High Blood Pressure
+Bufuquine 200,Formoterol,"Asthma, COPD"
+Glycomine 800,Cloranolol,"Asthma, COPD"
+Chlorfen 100,Butidrine,"Asthma, COPD"
+Buprapium,Pindolol,"Asthma, COPD"
+Zilpadine,Sitagliptin + Metformin,Type 2 Diabetes
+Bucinvir 500,Epinephrine,"Asthma, COPD"
+Dilegrel,Tertatolol,"Asthma, COPD"
+Omedine,Etofylline + Theophylline,"Asthma, COPD"
+Amrinol,Tertatolol,"Asthma, COPD"
+Bevannol,Timolol,"Asthma, COPD"
+Carvetan 650,Aclidinium,"Asthma, COPD"
+Metoprodine,Picumeterol,"Asthma, COPD"
+Ibucin 800,Ephedrine,"Asthma, COPD"
+Propranide,Metformin,Type 2 Diabetes
+Atorzole,Chloroxylenol,"Antiseptic, Disinfectant"
+Diphentan,Albendazole,Parasitic Worm Infections
+Terbimine,Cloranolol,"Asthma, COPD"
+Cetidol 400,Ramipril,High Blood Pressure
+Phentin,Corbadrine,"Asthma, COPD"
+Cefgrel 250,Acetylsalicylic Acid,"Pain, Heart Attack Prevention"
+Picuzine 800,Salbutamol,"Asthma, COPD"
+Nardezine,Toliprolol,"Asthma, COPD"
+Levalzole 200,Ketoconazole,Fungal Infections
+Protocin,Cimaterol,"Asthma, COPD"
+Bucintin,Nardeterol,"Asthma, COPD"
+Practoxine,Terbutaline,"Asthma, COPD"
+Atenofen,Atenolol,"Asthma, COPD"
+Metrodol,Nipradilol,"Asthma, COPD"
+Sulfixime 100,Ranitidine,"Acidity, Stomach Ulcers"
+Deflamine,Dexpropranolol,"Asthma, COPD"
+Acymol 200,Ceftriaxone,Bacterial Infections
+Betaxogrel,Prenalterol,"Asthma, COPD"
+Glimcin 400,Penbutolol,"Asthma, COPD"
+Cefnide 500,Bisoprolol,"Asthma, COPD"
+Flucodol,Ibuprofen,"Pain, Inflammation"
+Budesone,Pantoprazole,"Acidity, GERD"
+Aceburin,Tertatolol,"Asthma, COPD"
+Zilpanide,Pindolol,"Asthma, COPD"
+Sertxacin 1000,Metipranolol,"Asthma, COPD"
+Levobulol 650,Alprenolol,"Asthma, COPD"
+Oflodol,Ciclesonide,"Asthma, Allergies"
+Bufuzine,Povidone-Iodine,"Antiseptic, Wound Care"
+Epaquine,Sitagliptin + Metformin,Type 2 Diabetes
+Pirbutan,Ibuprofen,"Pain, Inflammation"
+Epacin,Norfloxacin,Bacterial Infections
+Coltecin,Hydrocortisone,"Inflammation, Autoimmune Conditions"
+Ibopadol,Zinterol,"Asthma, COPD"
+Nardepium,Labetalol,"Asthma, COPD"
+Quintamol,Carvedilol,"Asthma, COPD"
+Tolinide 1000,Brovallol,"Asthma, COPD"
+Nipragrel,Telmisartan,High Blood Pressure
+Tioquine,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Oflocort,Montelukast,"Asthma, Allergies"
+Dolonol,Mometasone,"Asthma, Allergies"
+Dommin 100,Glimepiride,Type 2 Diabetes
+Isopromol 650,Tilisolol,"Asthma, COPD"
+Talilol 1000,Salmeterol + Fluticasone,"Asthma, COPD"
+Ibopacin 1000,Betaxolol,"Asthma, COPD"
+Aclinac 650,Atorvastatin,High Cholesterol
+Montevir,Bucindolol,"Asthma, COPD"
+Corbazole,Atenolol,"Asthma, COPD"
+Rimitan 650,Cetirizine,Allergies
+Metipramycin 400,Sibenadet,"Asthma, COPD"
+Penbutan 1000,Sitagliptin + Metformin,Type 2 Diabetes
+Sulfontan 400,Salmefamol,"Asthma, COPD"
+Dobunate,Zinterol,"Asthma, COPD"
+Brovazole,Tertatolol,"Asthma, COPD"
+Bufuvir,Dexpropranolol,"Asthma, COPD"
+Butozole 1000,Levalbuterol,"Asthma, COPD"
+Bisorol 400,Esomeprazole,"Acid Reflux, GERD"
+Befunide,Terbinafine,Fungal Infections
+Betaxocin,Olodaterol,"Asthma, COPD"
+Momemine 400,Pirbuterol,"Asthma, COPD"
+Diphensone,Alprenolol,"Asthma, COPD"
+Oselrol,Reproterol,"Asthma, COPD"
+Glimrol,Bitolterol,"Asthma, COPD"
+Bambuxime,Nadolol,"Asthma, COPD"
+Sulfirin 250,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Dolopium,Dexpropranolol,"Asthma, COPD"
+Cetacin,Bevantolol,"Asthma, COPD"
+Dioxetin,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Buninol,Moprolol,"Asthma, COPD"
+Salxacin,Cimaterol,"Asthma, COPD"
+Esmonate,Moprolol,"Asthma, COPD"
+Alumnac,Levobunolol,"Asthma, COPD"
+Corbaxacin,Olodaterol,"Asthma, COPD"
+Penbunate 1000,Fexofenadine,Allergies
+Glimride 800,Dexamethasone,"Inflammation, Autoimmune Conditions"
+Bevancin,Doxycycline,Bacterial Infections
+Amocin 800,Toliprolol,"Asthma, COPD"
+Clopinac,Ritodrine,"Asthma, COPD"
+Iverxacin,Carazolol,"Asthma, COPD"
+Brovacin,Metipranolol,"Asthma, COPD"
+Doxytamol,Ritodrine,"Asthma, COPD"
+Tiozole,Norfloxacin,Bacterial Infections
+Dexproxime 650,Reproterol,"Asthma, COPD"
+Acebuzole,Carvedilol,"Asthma, COPD"
+Atenoquine,Bucumolol,"Asthma, COPD"
+Cimamin,Esmolol,"Asthma, COPD"
+Levonol,Xibenolol,"Asthma, COPD"
+Cimaquine,Levocetirizine,Allergies
+Dexanide 650,Norfloxacin,Bacterial Infections
+Ondandine 650,Bevantolol,"Asthma, COPD"
+Acetylmol,Pirbuterol,"Asthma, COPD"
+Ondanride 800,Sertraline,"Depression, Anxiety"
+Levopine,Pindolol,"Asthma, COPD"
+Hexonol,Clorprenaline,"Asthma, COPD"
+Tolitamol,Rosuvastatin,High Cholesterol
+Vilantan,Pantoprazole,"Acidity, GERD"
+Albutin,Metoprolol,"Asthma, COPD"
+Coltesone,Indacaterol,"Asthma, COPD"
+Mepinmol,Diclofenac,"Muscle Pain, Joint Pain"
+Dexanol,Cefotaxime,Bacterial Infections
+Moprocin,Ofloxacin,Bacterial Infections
+Ritomycin,Amoxicillin + Clavulanate,Bacterial Infections
+Coltenate,Ciprofloxacin,Bacterial Infections
+Albuxime,Bucindolol,"Asthma, COPD"
+Practosone,Levothyroxine,Hypothyroidism
+Cimaxacin,Spiropent,"Asthma, COPD"
+Rimixime,Dopamine,"Asthma, COPD"
+Oflonac 650,Dilevalol,"Asthma, COPD"
+Esoride,Betamethasone,"Inflammation, Autoimmune Conditions"
+Dilepium,Paracetamol,"Fever, Pain Relief"
+Befuzole 100,Tretoquinol,"Asthma, COPD"
+Piculol,Amoxicillin + Clavulanate,Bacterial Infections
+Pantomine 800,Aluminium Hydroxide + Magnesium Hydroxide,"Acidity, Heartburn"
+Corbacort,Levosalbutamol,"Asthma, COPD"
+Flupium,Mebendazole,Parasitic Worm Infections
+Levobunol,Reproterol,"Asthma, COPD"
+Orcizine 800,Pindolol,"Asthma, COPD"
+Loraquine,Befunolol,"Asthma, COPD"
+Tiligrel,Butidrine,"Asthma, COPD"
+Atorpium,Doxycycline,Bacterial Infections
+Dobuxime,Ethylnorepinephrine,"Asthma, COPD"
+Ranixacin,Pindolol,"Asthma, COPD"
+Procacort,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Beclomycin,Formoterol,"Asthma, COPD"
+Salmedol,Toliprolol,"Asthma, COPD"
+Bufugrel 200,Ciclesonide,"Asthma, Allergies"
+Terbirol 1000,Methoxyphenamine,"Asthma, COPD"
+Metipraride,Fenoterol,"Asthma, COPD"
+Buniride,Aclidinium,"Asthma, COPD"
+Picuxacin,Bupranolol,"Asthma, COPD"
+Rosuride,Formoterol + Budesonide,"Asthma, COPD"
+Bambuvir,Betamethasone,"Inflammation, Autoimmune Conditions"
+Cimadol,Deflazacort,"Inflammation, Autoimmune Conditions"
+Cetaline 1000,Tertatolol,"Asthma, COPD"
+Bitolnate,Metaproterenol,"Asthma, COPD"
+Ipramine,Esomeprazole,"Acid Reflux, GERD"
+Esmodine,Betamethasone,"Inflammation, Autoimmune Conditions"
+Clorfen,Epinephrine,"Asthma, COPD"
+Bunimycin,Oxyfedrine,"Asthma, COPD"
+Isoerol 250,Methoxyphenamine,"Asthma, COPD"
+Alprenide,Arotinolol,"Asthma, COPD"
+Povixine,Bisoprolol,High Blood Pressure
+Terbucin,Dobutamine,"Asthma, COPD"
+Ondandine,Levalbuterol,"Asthma, COPD"
+Dioxemin 200,Salmefamol,"Asthma, COPD"
+Buferin,Sitagliptin + Metformin,Type 2 Diabetes
+Sotetamol,Amoxicillin,Bacterial Infections
+Bufesone,Ivermectin,Parasitic Infections
+Esonac,Corbadrine,"Asthma, COPD"
+Clormycin,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Albumine,Procaterol,"Asthma, COPD"
+Acynac,Nifenalol,"Asthma, COPD"
+Chlortan,Cefotaxime,Bacterial Infections
+Penbumin,Colterol,"Asthma, COPD"
+Sulfonxine 800,Salmefamol,"Asthma, COPD"
+Bisonate 650,Practolol,"Asthma, COPD"
+Epamine,Ketoconazole,Fungal Infections
+Bevanvir,Povidone-Iodine,"Antiseptic, Wound Care"
+Losalol,Levosalbutamol,"Asthma, COPD"
+Ibopacin,Doxycycline,Bacterial Infections
+Repropium,Bupranolol,"Asthma, COPD"
+Bupranol,Levothyroxine,Hypothyroidism
+Cimaxine 250,Fluoxetine,"Depression, OCD"
+Metopromine,Ondansetron,"Acidity, GERD"
+Predfen,Indacaterol,"Asthma, COPD"
+Alpreride,Terbutaline,"Asthma, COPD"
+Isoepine 500,Orciprenaline,"Asthma, COPD"
+Tretoxine,Carbuterol,"Asthma, COPD"
+Flucotin,Bunitrolol,"Asthma, COPD"
+Bevanrin,Brovallol,"Asthma, COPD"
+Ondanzole,Umeclidinium,"Asthma, COPD"
+Budexime,Terbinafine,Fungal Infections
+Cefsone 650,Brovallol,"Asthma, COPD"
+Nardemycin,Salmeterol,"Asthma, COPD"
+Talipine 1000,Albendazole,Parasitic Worm Infections
+Predcort,Quinprenaline,"Asthma, COPD"
+Tertanate,Budesonide,"Asthma, COPD"
+Flutizole,Itraconazole,Fungal Infections
+Norefen,Cloranolol,"Asthma, COPD"
+Bevancort,Formoterol,"Asthma, COPD"
+Levalmin 800,Oxprenolol,"Asthma, COPD"
+Pindomine,Glycopyrrolate,"Asthma, COPD"
+Clentamol,Framycetin,Bacterial Skin Infections
+Ethylgrel,Zinterol,"Asthma, COPD"
+Bucincin,Pantoprazole,"Acidity, GERD"
+Ethylride,Ephedrine,"Asthma, COPD"
+Indenate,Isoxsuprine,"Asthma, COPD"
+Ibuquine,Corbadrine,"Asthma, COPD"
+Metmin 400,Bucumolol,"Asthma, COPD"
+Rosucort,Salbutamol,"Asthma, COPD"
+Olodadine,Tulobuterol,"Asthma, COPD"
+Tilixime 800,Norepinephrine,"Asthma, COPD"
+Isoprogrel 100,Amoxicillin + Clavulanate,Bacterial Infections
+Labedol,Sibenadet,"Asthma, COPD"
+Doxytin,Mebendazole,Parasitic Worm Infections
+Iverride,Ibuprofen,"Pain, Inflammation"
+Esomycin 650,Carteolol,"Asthma, COPD"
+Bucurin 650,Bufetolol,"Asthma, COPD"
+Carbuquine,Olodaterol,"Asthma, COPD"
+Tretomin,Epanolol,"Asthma, COPD"
+Oxyfecin 800,Bevantolol,"Asthma, COPD"
+Isoerin 250,Tazolol,"Asthma, COPD"
+Acebupium,Brovallol,"Asthma, COPD"
+Tretorin,Practolol,"Asthma, COPD"
+Valaride,Bunitrolol,"Asthma, COPD"
+Dobuquine 650,Nadolol,"Asthma, COPD"
+Betatan,Nadolol,"Asthma, COPD"
+Pirbumine,Fluconazole,Fungal Infections
+Montetan,Nadolol,"Asthma, COPD"
+Dicloxime,Salmefamol,"Asthma, COPD"
+Labexime 800,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Bisozole 400,Mometasone,"Asthma, Allergies"
+Flutisone,Toliprolol,"Asthma, COPD"
+Predtamol,Albendazole,Parasitic Worm Infections
+Etopium,Prednisolone,"Inflammation, Autoimmune Conditions"
+Albenquine,Olodaterol,"Asthma, COPD"
+Rimipine,Amoxicillin,Bacterial Infections
+Valazine,Propranolol,"Asthma, COPD"
+Oxyfelol 100,Oxyfedrine,"Asthma, COPD"
+Losaxacin,Arformoterol,"Asthma, COPD"
+Clenlol,Mepindolol,"Asthma, COPD"
+Levobudine,Bucindolol,"Asthma, COPD"
+Cetinol,Dilevalol,"Asthma, COPD"
+Domnol,Methoxyphenamine,"Asthma, COPD"
+Levorol,Quinprenaline,"Asthma, COPD"
+Dopazole,Diclofenac,"Muscle Pain, Joint Pain"
+Brovanac,Nifenalol,"Asthma, COPD"
+Befufen,Ipratropium,"Asthma, COPD"
+Nadogrel 800,Oxprenolol,"Asthma, COPD"
+Doxypium,Losartan,High Blood Pressure
+Itramine,Fluconazole,Fungal Infections
+Pronenate,Labetalol,"Asthma, COPD"
+Montezole,Practolol,"Asthma, COPD"
+Tretotan 500,Oxprenolol,"Asthma, COPD"
+Terbirol 800,Nadolol,"Asthma, COPD"
+Esmonide,Olodaterol,"Asthma, COPD"
+Mebennol,Clorprenaline,"Asthma, COPD"
+Ranisone,Itraconazole,Fungal Infections
+Betaxorin 200,Picumeterol,"Asthma, COPD"
+Niprapium 100,Telmisartan,High Blood Pressure
+Fexofen 400,Zilpaterol,"Asthma, COPD"
+Ondanpine 800,Rosuvastatin,High Cholesterol
+Carvecin,Cefotaxime,Bacterial Infections
+Dexprolol 200,Reproterol,"Asthma, COPD"
+Butirol,Arformoterol,"Asthma, COPD"
+Nadotan 250,Oseltamivir,Flu (Influenza)
+Atorxime 400,Corbadrine,"Asthma, COPD"
+Dexanac 1000,Etofylline + Theophylline,"Asthma, COPD"
+Nadomol 1000,Levalbuterol,"Asthma, COPD"
+Levofen 650,Pheniramine,Allergies
+Methoxymin,Dopamine,"Asthma, COPD"
+Povivir 650,Salmeterol + Fluticasone,"Asthma, COPD"
+Cefpine,Indacaterol,"Asthma, COPD"
+Fenotan 250,Betaxolol,"Asthma, COPD"
+Tertaquine,Amoxicillin + Clavulanate,Bacterial Infections
+Hydrorol 200,Reproterol,"Asthma, COPD"
+Sulfonzole 1000,Levocetirizine,Allergies
+Doxynate 500,Bevantolol,"Asthma, COPD"
+Ibumin,Oxprenolol,"Asthma, COPD"
+Isoelol,Sotalol,"Asthma, COPD"
+Phenvir,Formoterol,"Asthma, COPD"
+Cefzine,Sulfinalol,"Asthma, COPD"
+Bucusone,Dilevalol,"Asthma, COPD"
+Moproline,Cetirizine,Allergies
+Parapium,Ethylnorepinephrine,"Asthma, COPD"
+Nadoxine 800,Fluticasone,"Asthma, Allergies"
+Labemol,Amlodipine,High Blood Pressure
+Fenovir,Arotinolol,"Asthma, COPD"
+Tiolol,Bucumolol,"Asthma, COPD"
+Timotamol 100,Mabuterol,"Asthma, COPD"
+Umegrel,Bupranolol,"Asthma, COPD"
+Cimarol 500,Quinprenaline,"Asthma, COPD"
+Talitamol 500,Sibenadet,"Asthma, COPD"
+Poviline,Arotinolol,"Asthma, COPD"
+Deflalol,Loratadine,Allergies
+Amloxacin 250,Tertatolol,"Asthma, COPD"
+Isoxlol,Terbinafine,Fungal Infections
+Budepine,Diphenhydramine,"Allergies, Cough"
+Dicloxacin 1000,Indenolol,"Asthma, COPD"
+Amoquine,Ephedrine,"Asthma, COPD"
+Befuxime 100,Oseltamivir,Flu (Influenza)
+Sertmycin,Pheniramine,Allergies
+Bisofen,Mepindolol,"Asthma, COPD"
+Momepium 200,Methylprednisolone,"Inflammation, Autoimmune Conditions"
+Timoxine 650,Tilisolol,"Asthma, COPD"
+Deflavir,Dopamine,"Asthma, COPD"
+Cetilol,Deflazacort,"Inflammation, Autoimmune Conditions"
+Atordine,Domperidone,"Nausea, Vomiting"
+Bufezole,Montelukast,"Asthma, Allergies"
+Tilirol,Fluconazole,Fungal Infections
+Umedol,Pronethalol,"Asthma, COPD"
+Corbapium,Ciprofloxacin,Bacterial Infections
+Betazole,Betaxolol,"Asthma, COPD"
+Orcixacin,Isoxsuprine,"Asthma, COPD"
+Ondanmine,Arformoterol,"Asthma, COPD"
+Albunac,Umeclidinium,"Asthma, COPD"
+Xibezole,Quinprenaline,"Asthma, COPD"
+Zilpapine,Levobunolol,"Asthma, COPD"
+Caratin 800,Isoetharine,"Asthma, COPD"
+Tulorin,Pindolol,"Asthma, COPD"
+Esozole 400,Acyclovir,Viral Infections
+Labefen 650,Clotrimazole,Fungal Infections
+Clennide,Beclomethasone,"Asthma, COPD"
+Isoxmol 100,Levocetirizine,Allergies
+Fenonate 400,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Dexprolol 1000,Propranolol,"Asthma, COPD"
+Mepincort,Bunitrolol,"Asthma, COPD"
+Pronetan 1000,Arformoterol,"Asthma, COPD"
+Bisoxacin,Etafedrine,"Asthma, COPD"
+Bisosone 650,Clotrimazole,Fungal Infections
+Flugrel,Bucindolol,"Asthma, COPD"
+Esmotin 1000,Dexpropranolol,"Asthma, COPD"
+Bisomin,Dilevalol,"Asthma, COPD"
+Pirbugrel,Toliprolol,"Asthma, COPD"
+Amlopine,Levocetirizine,Allergies
+Hexopine,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Amrinol 650,Loratadine,Allergies
+Nipraxacin,Clotrimazole,Fungal Infections
+Acyxine,Bufetolol,"Asthma, COPD"
+Etomine,Formoterol + Budesonide,"Asthma, COPD"
+Dilexacin,Salmeterol + Fluticasone,"Asthma, COPD"
+Isoxmin,Talinolol,"Asthma, COPD"
+Ephemycin,Pindolol,"Asthma, COPD"
+Ritorin,Metoprolol,"Asthma, COPD"
+Ibopaline,Oseltamivir,Flu (Influenza)
+Dexprosone,Sotalol,"Asthma, COPD"
+Bambupium,Olodaterol,"Asthma, COPD"
+Dilesone,Tiotropium,"Asthma, COPD"
+Levobumol,Epanolol,"Asthma, COPD"
+Vilanzole 1000,Oseltamivir,Flu (Influenza)
+Carapine,Levosalbutamol,"Asthma, COPD"
+Paraxine,Umeclidinium,"Asthma, COPD"
+Cefmine 500,Dexpropranolol,"Asthma, COPD"
+Moprolol,Indacaterol,"Asthma, COPD"
+Pirbucin,Bopindolol,"Asthma, COPD"
+Prednac,Tiotropium,"Asthma, COPD"
+Amrimine,Indenolol,"Asthma, COPD"
+Chlorvir,Ofloxacin,Bacterial Infections
+Butovir,Bevantolol,"Asthma, COPD"
+Etafemol 100,Carvedilol,"Asthma, COPD"
+Flutixacin,Xamoterol,"Asthma, COPD"
+Bunipium,Tiotropium,"Asthma, COPD"
+Momegrel,Deflazacort,"Inflammation, Autoimmune Conditions"
+Nifezole,Ketoconazole,Fungal Infections
+Momemin,Bopindolol,"Asthma, COPD"
+Losazole 250,Practolol,"Asthma, COPD"
+Amlorin,Bucindolol,"Asthma, COPD"
+Glimxime,Dobutamine,"Asthma, COPD"
+Sulfizole,Timolol,"Asthma, COPD"
+Indenac,Bisoprolol,"Asthma, COPD"
+Bambugrel 500,Bopindolol,"Asthma, COPD"
+Nipramol 500,Toliprolol,"Asthma, COPD"
+Aclipium,Prenalterol,"Asthma, COPD"
+Tulodine,Ofloxacin,Bacterial Infections
+Mebenride,Fexofenadine,Allergies
+Zintenac 400,Sulfonterol,"Asthma, COPD"
+Reprofen 800,Pronethalol,"Asthma, COPD"
+Valadine 250,Picumeterol,"Asthma, COPD"
+Iversone,Framycetin,Bacterial Skin Infections
+Cetanol,Betaxolol,"Asthma, COPD"
+Clorzole 250,Orciprenaline,"Asthma, COPD"
+Acetyldol,Ketoconazole,Fungal Infections
+Domcort,Sotalol,"Asthma, COPD"
+Levozole,Oxprenolol,"Asthma, COPD"
+Buderin,Bopindolol,"Asthma, COPD"
+Atordol 250,Cefixime,Bacterial Infections
+Amlonate,Bufetolol,"Asthma, COPD"
+Bucinxine,Amoxicillin + Clavulanate,Bacterial Infections
+Ivermin,Povidone-Iodine,"Antiseptic, Wound Care"
+Isopropium,Isoetharine,"Asthma, COPD"
+Cefgrel,Dilevalol,"Asthma, COPD"
+Bupraride 200,Ranitidine,"Acidity, Stomach Ulcers"
+Prednate 800,Propranolol,"Asthma, COPD"
+Sibenfen,Prenalterol,"Asthma, COPD"
+Salpine 1000,Ketoconazole,Fungal Infections
+Amomycin,Arotinolol,"Asthma, COPD"
+Xibepium 100,Rosuvastatin,High Cholesterol
+Mebenfen,Nadolol,"Asthma, COPD"
+Arotivir,Bisoprolol,"Asthma, COPD"
+Bucinquine 100,Isoxsuprine,"Asthma, COPD"
+Zilpaxacin,Amoxicillin,Bacterial Infections
+Ketotamol,Befunolol,"Asthma, COPD"
+Amricort,Mepindolol,"Asthma, COPD"
+Carvenol 800,Bisoprolol,High Blood Pressure
+Xibenac,Clotrimazole,Fungal Infections
+Butosone,Salmeterol,"Asthma, COPD"
+Celicort 800,Alprenolol,"Asthma, COPD"
+Betamin,Norfloxacin,Bacterial Infections
+Beclonol 500,Ketoconazole,Fungal Infections
+Orcinate,Mabuterol,"Asthma, COPD"
+Tertapine,Mebendazole,Parasitic Worm Infections
+Acebuline,Celiprolol,"Asthma, COPD"
+Ethylzole,Terbutaline,"Asthma, COPD"
+Hydroxyfen,Mepindolol,"Asthma, COPD"
+Bucinline,Colterol,"Asthma, COPD"
+Bufumycin,Norepinephrine,"Asthma, COPD"
+Epapium,Diphenhydramine,"Allergies, Cough"
+Dobumine 800,Prednisolone,"Inflammation, Autoimmune Conditions"
+Ibumin 1000,Tiotropium,"Asthma, COPD"
+Doburin 100,Salbutamol,"Asthma, COPD"
+Dobunac 200,Paracetamol,"Fever, Pain Relief"
+Dexprofen 200,Ibopamine,"Asthma, COPD"
+Carbuline 250,Etafedrine,"Asthma, COPD"
+Atortamol,Timolol,"Asthma, COPD"
+Epirol,Dioxethedrin,"Asthma, COPD"
+Betaxotin,Domperidone,"Nausea, Vomiting"
+Atordol,Butidrine,"Asthma, COPD"
+Paramine,Nardeterol,"Asthma, COPD"
+Domnac,Ritodrine,"Asthma, COPD"
+Isoprozole,Mabuterol,"Asthma, COPD"
+Sibenzole,Propranolol,"Asthma, COPD"
+Ephecort,Ofloxacin,Bacterial Infections
+Carbuquine 200,Mepindolol,"Asthma, COPD"
+Rimitamol,Montelukast,"Asthma, Allergies"
+Sertline 400,Tilisolol,"Asthma, COPD"
+Ibopaxacin,Acyclovir,Viral Infections
+Ibopatin,Amoxicillin + Clavulanate,Bacterial Infections
+Practonate 1000,Butidrine,"Asthma, COPD"
+Tazonate 800,Methylprednisolone,"Inflammation, Autoimmune Conditions"
+Bambudine,Zinterol,"Asthma, COPD"
+Clenxime,Salmefamol,"Asthma, COPD"
+Aclipium 400,Etafedrine,"Asthma, COPD"
+Sibenvir 400,Sotalol,"Asthma, COPD"
+Dobuline,Levosalbutamol,"Asthma, COPD"
+Sotaxine,Moprolol,"Asthma, COPD"
+Bisonac,Tilisolol,"Asthma, COPD"
+Pronerin,Arotinolol,"Asthma, COPD"
+Amovir,Epinephrine,"Asthma, COPD"
+Rosupine,Isoxsuprine,"Asthma, COPD"
+Isopromine 100,Indenolol,"Asthma, COPD"
+Arfordol 100,Sotalol,"Asthma, COPD"
+Atorride,Arformoterol,"Asthma, COPD"
+Epaxime,Deflazacort,"Inflammation, Autoimmune Conditions"
+Bunifen 500,Dioxethedrin,"Asthma, COPD"
+Domgrel,Ramipril,High Blood Pressure
+Aclimol,Alprenolol,"Asthma, COPD"
+Nadoquine,Methoxyphenamine,"Asthma, COPD"
+Mabunol,Levosalbutamol,"Asthma, COPD"
+Tazomin,Brovallol,"Asthma, COPD"
+Fenolol 1000,Bisoprolol,"Asthma, COPD"
+Betagrel 250,Hydroxychloroquine,Viral Infections
+Coltexime 650,Etafedrine,"Asthma, COPD"
+Amonide,Aclidinium,"Asthma, COPD"
+Ciclemine,Sibenadet,"Asthma, COPD"
+Epanol,Diclofenac,"Muscle Pain, Joint Pain"
+Indazole,Carteolol,"Asthma, COPD"
+Bucinquine,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Oxyfetan,Nifenalol,"Asthma, COPD"
+Butocort,Bucindolol,"Asthma, COPD"
+Flutinol 100,Ondansetron,"Acidity, GERD"
+Corbadol,Mepindolol,"Asthma, COPD"
+Butidine 1000,Colterol,"Asthma, COPD"
+Tionol 400,Ondansetron,"Acidity, GERD"
+Indezole,Tulobuterol,"Asthma, COPD"
+Phenxime,Epinephrine,"Asthma, COPD"
+Pindotan,Mometasone,"Asthma, Allergies"
+Povimin,Sertraline,"Depression, Anxiety"
+Nifequine 800,Xamoterol,"Asthma, COPD"
+Alumnate,Losartan,High Blood Pressure
+Cimalol,Telmisartan,High Blood Pressure
+Esocort,Montelukast,"Asthma, Allergies"
+Ketoxine,Salmefamol,"Asthma, COPD"
+Metnide,Amlodipine,High Blood Pressure
+Oxprecort,Dilevalol,"Asthma, COPD"
+Diphenpine,Dioxethedrin,"Asthma, COPD"
+Tretocort,Carvedilol,"Asthma, COPD"
+Dexprozole,Indacaterol,"Asthma, COPD"
+Penburide,Losartan,High Blood Pressure
+Doxysone,Dexamethasone,"Inflammation, Autoimmune Conditions"
+Bupraquine,Azithromycin,Bacterial Infections
+Metipramycin,Sulfonterol,"Asthma, COPD"
+Valarin 1000,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Proprazole,Valacyclovir,Viral Infections
+Dopadol,Bufuralol,"Asthma, COPD"
+Deflazole,Aclidinium,"Asthma, COPD"
+Talicin,Reproterol,"Asthma, COPD"
+Deflazine,Bopindolol,"Asthma, COPD"
+Diclocort,Bufetolol,"Asthma, COPD"
+Cetixacin 1000,Sotalol,"Asthma, COPD"
+Atenodine,Terbinafine,Fungal Infections
+Umedol 400,Spiropent,"Asthma, COPD"
+Sulfondol 500,Pirbuterol,"Asthma, COPD"
+Ciclepium,Umeclidinium,"Asthma, COPD"
+Carbuzine 800,Bunitrolol,"Asthma, COPD"
+Practoquine,Glimepiride,Type 2 Diabetes
+Mettin,Bufetolol,"Asthma, COPD"
+Salmecort 800,Domperidone,"Nausea, Vomiting"
+Nardenide,Cetamolol,"Asthma, COPD"
+Pindotamol 250,Mebendazole,Parasitic Worm Infections
+Cefcin,Ranitidine,"Acidity, Stomach Ulcers"
+Indesone 400,Indenolol,"Asthma, COPD"
+Befupium,Hydrocortisone,"Inflammation, Autoimmune Conditions"
+Bopinvir,Salmeterol,"Asthma, COPD"
+Sibenmol,Propranolol,"Asthma, COPD"
+Metaprodol,Formoterol + Budesonide,"Asthma, COPD"
+Picuxine,Levothyroxine,Hypothyroidism
+Bucudol,Ephedrine,"Asthma, COPD"
+Cetitan,Labetalol,"Asthma, COPD"
+Bufutin 100,Doxycycline,Bacterial Infections
+Metdol 200,Pantoprazole,"Acidity, GERD"
+Levoburin,Pindolol,"Asthma, COPD"
+Mabuzine,Arformoterol,"Asthma, COPD"
+Etocin 200,Xamoterol,"Asthma, COPD"
+Sibenride,Ceftriaxone,Bacterial Infections
+Dexamine,Mabuterol,"Asthma, COPD"
+Butiline,Ceftriaxone,Bacterial Infections
+Bufumine 1000,Olodaterol,"Asthma, COPD"
+Epivir,Levosalbutamol,"Asthma, COPD"
+Atenonol,Nadolol,"Asthma, COPD"
+Nadotan,Levocetirizine,Allergies
+Flutitan 100,Quinprenaline,"Asthma, COPD"
+Tertagrel,Levothyroxine,Hypothyroidism
+Albenlol,Ondansetron,"Acidity, GERD"
+Pindozole 400,Bucindolol,"Asthma, COPD"
+Alpredol,Nadolol,"Asthma, COPD"
+Levocort,Telmisartan,High Blood Pressure
+Dilevir 800,Metipranolol,"Asthma, COPD"
+Mabumycin 1000,Dioxethedrin,"Asthma, COPD"
+Raniride 250,Ibuprofen,"Pain, Inflammation"
+Carbuxacin 1000,Ephedrine,"Asthma, COPD"
+Metiprafen,Acebutolol,"Asthma, COPD"
+Salrol,Isoetharine,"Asthma, COPD"
+Pirbutamol,Formoterol + Budesonide,"Asthma, COPD"
+Acebunol 250,Colterol,"Asthma, COPD"
+Nipraride,Nifenalol,"Asthma, COPD"
+Xibepine,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Rimigrel,Levalbuterol,"Asthma, COPD"
+Alprecort 100,Etafedrine,"Asthma, COPD"
+Reprorol 800,Rosuvastatin,High Cholesterol
+Prenalxacin,Cetamolol,"Asthma, COPD"
+Isoefen 800,Butofilolol,"Asthma, COPD"
+Ephenide,Bucindolol,"Asthma, COPD"
+Moprovir,Tertatolol,"Asthma, COPD"
+Alumtin,Oseltamivir,Flu (Influenza)
+Befurin 400,Quinprenaline,"Asthma, COPD"
+Ritonate,Indacaterol,"Asthma, COPD"
+Terbizole,Mebendazole,Parasitic Worm Infections
+Episone 1000,Bevantolol,"Asthma, COPD"
+Practozine 500,Pirbuterol,"Asthma, COPD"
+Cetiride,Dioxethedrin,"Asthma, COPD"
+Itranide,Ceftriaxone,Bacterial Infections
+Tolirin 800,Levothyroxine,Hypothyroidism
+Hydrotamol,Salmefamol,"Asthma, COPD"
+Bucumin 1000,Ketoconazole,Fungal Infections
+Diphenlol 250,Timolol,"Asthma, COPD"
+Flutipine,Domperidone,"Nausea, Vomiting"
+Metopronate,Fenoterol,"Asthma, COPD"
+Ciclevir,Albendazole,Parasitic Worm Infections
+Domfen,Ibuprofen + Paracetamol,"Pain, Fever, Inflammation"
+Chlormol 1000,Ceftriaxone,Bacterial Infections
+Indaxine,Framycetin,Bacterial Skin Infections
+Cartecin,Oxprenolol,"Asthma, COPD"
+Diphentan 250,Dopamine,"Asthma, COPD"
+Esmozole 100,Timolol,"Asthma, COPD"
+Sotaxacin,Salmeterol + Fluticasone,"Asthma, COPD"
+Terbifen,Carteolol,"Asthma, COPD"
+Clotridine 200,Bopindolol,"Asthma, COPD"
+Amoxime,Ondansetron,"Acidity, GERD"
+Ephesone,Levothyroxine,Hypothyroidism
+Salgrel,Picumeterol,"Asthma, COPD"
+Fexocort 1000,Salmefamol,"Asthma, COPD"
+Dexprosone 250,Ofloxacin,Bacterial Infections
+Dopanate 100,Norepinephrine,"Asthma, COPD"
+Amlolol 650,Ondansetron,"Acidity, GERD"
+Atormycin 400,Salmeterol + Fluticasone,"Asthma, COPD"
+Bufuxacin,Zilpaterol,"Asthma, COPD"
+Vilanzine 800,Procaterol,"Asthma, COPD"
+Cetazole,Acebutolol,"Asthma, COPD"
+Mabuzole,Betaxolol,"Asthma, COPD"
+Levaldol,Nardeterol,"Asthma, COPD"
+Sulfoncort,Carteolol,"Asthma, COPD"
+Levobumycin 1000,Acyclovir,Viral Infections
+Amriline,Protokylol,"Asthma, COPD"
+Mepinline 250,Ibuprofen,"Pain, Inflammation"
+Diclotan 650,Cetamolol,"Asthma, COPD"
+Doparin,Dobutamine,"Asthma, COPD"
+Mebennol 400,Xibenolol,"Asthma, COPD"
+Metapronide,Tretoquinol,"Asthma, COPD"
+Tretoride,Sertraline,"Depression, Anxiety"
+Levalline,Propranolol,"Asthma, COPD"
+Butopium 800,Nadolol,"Asthma, COPD"
+Bufenol,Clorprenaline,"Asthma, COPD"
+Arforsone,Itraconazole,Fungal Infections
+Epimycin,Practolol,"Asthma, COPD"
+Alpremine,Ethylnorepinephrine,"Asthma, COPD"
+Metroline 200,Nifenalol,"Asthma, COPD"
+Bitoldine,Amoxicillin,Bacterial Infections
+Montenide,Nifenalol,"Asthma, COPD"
+Bitolxime 250,Albuterol,"Asthma, COPD"
+Alpretamol,Penbutolol,"Asthma, COPD"
+Metopropine 250,Levosalbutamol,"Asthma, COPD"
+Albudol,Terbutaline,"Asthma, COPD"
+Momemol 200,Loratadine,Allergies
+Terbuxacin,Penbutolol,"Asthma, COPD"
+Tazoride,Isoxsuprine,"Asthma, COPD"
+Ondancin,Loratadine,Allergies
+Clornac,Spiropent,"Asthma, COPD"
+Oselrin,Ritodrine,"Asthma, COPD"
+Itrazole,Sitagliptin + Metformin,Type 2 Diabetes
+Metapromin 500,Levalbuterol,"Asthma, COPD"
+Hexozine,Sulfinalol,"Asthma, COPD"
+Ranifen,Albendazole,Parasitic Worm Infections
+Deflacin 250,Formoterol,"Asthma, COPD"
+Omepium,Methoxyphenamine,"Asthma, COPD"
+Tretomol,Atenolol,"Asthma, COPD"
+Cetaxacin 1000,Protokylol,"Asthma, COPD"
+Brovadine 200,Vilanterol,"Asthma, COPD"
+Sulfontin,Befunolol,"Asthma, COPD"
+Dilenide 400,Zinterol,"Asthma, COPD"
+Omenac,Arformoterol,"Asthma, COPD"
+Phentan,Cefixime,Bacterial Infections
+Repronate 1000,Clopidogrel,Blood Thinner
+Bitolmin,Povidone-Iodine,"Antiseptic, Wound Care"
+Oflovir,Ephedrine,"Asthma, COPD"
+Ephemine,Olodaterol,"Asthma, COPD"
+Mebenpium,Itraconazole,Fungal Infections
+Hydroxyquine,Budesonide,"Asthma, COPD"
+Nadonac,Epinephrine,"Asthma, COPD"
+Amopine 250,Reproterol,"Asthma, COPD"
+Ibopaxime 500,Arformoterol,"Asthma, COPD"
+Serttan,Tulobuterol,"Asthma, COPD"
+Levobuzole,Ephedrine,"Asthma, COPD"
+Sotemin 200,Formoterol + Budesonide,"Asthma, COPD"
+Oselxime 500,Doxycycline,Bacterial Infections
+Salnide,Bupranolol,"Asthma, COPD"
+Butoxacin 250,Betamethasone,"Inflammation, Autoimmune Conditions"
+Coltezole,Metronidazole,"Bacterial Infections, Parasitic Infections"
+Prenalmine 800,Tiotropium,"Asthma, COPD"
+Talitin,Ofloxacin,Bacterial Infections
+Fluconac 650,Tazolol,"Asthma, COPD"
+Fexodine,Timolol,"Asthma, COPD"
+Alummycin,Cefotaxime,Bacterial Infections
+Itramol 1000,Tiotropium,"Asthma, COPD"
+Diphenxime,Bupranolol,"Asthma, COPD"
+Prenalxacin 800,Practolol,"Asthma, COPD"
+Picutamol,Sotalol,"Asthma, COPD"
+Metaproline,Nadolol,"Asthma, COPD"
+Fenotamol,Omeprazole,"Acidity, Stomach Ulcers"
+Acebuxacin 1000,Mometasone,"Asthma, Allergies"
+Earwell,Otoplasty,"Otoplasty, from Ancient Greek οὖς (oûs), meaning ""ear"", and πλαστός (plastós), meaning ""moulded"", is a procedure for correcting the deformities and defects of the auricle (external ear), whether these defects are congenital conditions (e.g."

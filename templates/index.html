@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Generic Medicine Finder</title>
+    
+    <!-- Load our custom styles and external fonts/icons -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Decorative background elements -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <div class="container">
+        <!-- Main Header Section -->
+        <header>
+            <div class="logo-container">
+                <i class="fa-solid fa-capsules logo-icon"></i>
+            </div>
+            <h1>AI Generic Medicine Finder</h1>
+            <p>Discover affordable generic alternatives to expensive branded medicines instantly using our advanced AI matching system.</p>
+        </header>
+
+        <main>
+            <!-- Search Input Area -->
+            <div class="search-wrapper">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Enter medicine name (e.g., Dolo, Augmentin)..." autocomplete="off">
+                    <button id="searchBtn">
+                        <span>Search</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Quick search suggestions -->
+                <div class="search-hints">
+                    <span>Popular searches:</span>
+                    <button class="hint-btn">Paracetamol</button>
+                    <button class="hint-btn">Amoxicillin</button>
+                    <button class="hint-btn">Amlokind</button>
+                </div>
+            </div>
+
+            <!-- Loading State Indicator -->
+            <div id="loading" class="hidden">
+                <div class="loader">
+                    <div class="pill-loader"></div>
+                </div>
+                <p>Analyzing database for best matches...</p>
+            </div>
+
+            <!-- Container where search results will be injected by JS -->
+            <div id="resultContainer" class="hidden">
+            </div>
+
+            <!-- Random Medicines Exploration Section -->
+            <div id="exploreSection" class="explore-section">
+                <div class="explore-header">
+                    <h2><i class="fa-solid fa-compass"></i> Explore Medicines</h2>
+                    <button id="refreshBtn" class="refresh-btn" title="Load new random medicines">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </button>
+                </div>
+                <!-- Grid for random medicine cards -->
+                <div id="randomGrid" class="random-grid">
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer with Medical Disclaimer -->
+        <footer>
+            <div class="footer-content">
+                <i class="fa-solid fa-circle-info"></i>
+                <p><strong>Disclaimer:</strong> This tool is for informational purposes only and does not constitute medical advice. Always consult a healthcare professional before changing medications.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Load our frontend logic -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
